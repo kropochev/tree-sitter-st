@@ -1,0 +1,10 @@
+node_modules/
+build/
+target/
+*.wasm
+*.obj
+*.exp
+*.lib
+*.dll
+*.pdb
+.DS_Store

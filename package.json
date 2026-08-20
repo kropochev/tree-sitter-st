@@ -1,0 +1,13 @@
+{
+  "name": "tree-sitter-st",
+  "version": "0.1.0",
+  "description": "IEC 61131-3 Structured Text grammar for tree-sitter",
+  "license": "MIT",
+  "author": "st-lang contributors",
+  "main": "bindings/node",
+  "scripts": {
+    "generate": "tree-sitter generate --abi=15",
+    "parse": "tree-sitter parse",
+    "test": "tree-sitter test"
+  }
+}
