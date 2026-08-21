@@ -1,5 +1,6 @@
 /// <reference types="tree-sitter-cli/dsl" />
-// IEC 61131-3 Structured Text grammar for the st-lang Zed extension.
+// IEC 61131-3 Structured Text grammar.
+// https://github.com/kropochev/tree-sitter-st
 
 const PREC = {
   or: 1,

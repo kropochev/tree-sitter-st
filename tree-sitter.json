@@ -6,16 +6,17 @@
       "camelcase": "St",
       "scope": "source.st",
       "path": ".",
-      "file-types": ["st", "iecst", "scl", "exp"]
+      "file-types": ["st", "iecst", "scl", "exp", "vpl", "iecplc", "iecstl"],
+      "highlights": ["queries/highlights.scm"]
     }
   ],
   "metadata": {
     "version": "0.1.0",
     "license": "MIT",
     "description": "IEC 61131-3 Structured Text grammar for tree-sitter",
-    "authors": [{ "name": "st-lang contributors" }],
+    "authors": [{ "name": "kropochev" }],
     "links": {
-      "repository": "https://github.com/st-lang/st-lang"
+      "repository": "https://github.com/kropochev/tree-sitter-st"
     }
   },
   "bindings": {

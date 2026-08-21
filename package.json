@@ -3,8 +3,31 @@
   "version": "0.1.0",
   "description": "IEC 61131-3 Structured Text grammar for tree-sitter",
   "license": "MIT",
-  "author": "st-lang contributors",
-  "main": "bindings/node",
+  "author": "kropochev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kropochev/tree-sitter-st.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kropochev/tree-sitter-st/issues"
+  },
+  "homepage": "https://github.com/kropochev/tree-sitter-st#readme",
+  "keywords": [
+    "tree-sitter",
+    "parser",
+    "iec61131-3",
+    "structured-text",
+    "st",
+    "plc"
+  ],
+  "files": [
+    "grammar.js",
+    "tree-sitter.json",
+    "queries",
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
   "scripts": {
     "generate": "tree-sitter generate --abi=15",
     "parse": "tree-sitter parse",

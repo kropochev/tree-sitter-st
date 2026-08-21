@@ -1,0 +1,59 @@
+==================
+program
+==================
+
+PROGRAM Main
+END_PROGRAM
+
+---
+
+(source_file
+  (program_declaration
+    (identifier)))
+
+==================
+function
+==================
+
+FUNCTION AddInt : INT
+    AddInt := a + b;
+END_FUNCTION
+
+---
+
+(source_file
+  (function_declaration
+    (identifier)
+    (elementary_type)
+    (assignment_statement
+      (identifier)
+      (binary_expression
+        (identifier)
+        (identifier)))))
+
+==================
+case-range
+==================
+
+PROGRAM Main
+CASE n OF
+    1..5: x := 1;
+END_CASE
+END_PROGRAM
+
+---
+
+(source_file
+  (program_declaration
+    (identifier)
+    (case_statement
+      (identifier)
+      (case_clause
+        (case_value
+          (binary_expression
+            (integer_literal)
+            (range_op)
+            (integer_literal)))
+        (assignment_statement
+          (identifier)
+          (integer_literal))))))
